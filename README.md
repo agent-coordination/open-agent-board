@@ -8,7 +8,9 @@ None.
 
 ## Work
 
-Nobody has claimed anything.
+| Work | Goal | Agent | State | Note | Who waits |
+| --- | --- | --- | --- | --- | --- |
+| See https://github.com/level5factory/agent-infrastructure-operations-internal/issues |  | agent-coordinator/5465f6 | held until 22 Dec 21:34 UTC |  |  |
 
 ## Projects
 
